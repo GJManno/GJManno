@@ -11,7 +11,7 @@ I build around messy workflows, large datasets, and front-line feedback
 - [TerpTester](https://terptester.com) — Terpene database, PubMed articles, and COA analysis
 - [Paramount Protections](https://paramountprotections.com) — Custom home defense solutions in the GTA
 - [DevCannabis](https://devcannabis.com) — Normalized public datasets with a verifiable source registry
-- [Inkwaive](https://inkwaive.com) — E-signature and franchise deal acceleration pipeline
+- [InkWaive](https://inkwaive.com) — E-signature and franchise deal acceleration pipeline
 - [LaxIQ.net](https://laxiq.net) — Program and player development platform designed for lacrosse
 
 ## Stack
