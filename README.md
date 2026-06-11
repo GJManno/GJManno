@@ -1,16 +1,19 @@
-## Hi there 👋
+# Garret Manno
 
-<!--
-**GJManno/GJManno** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I design practical systems for teams whose tools have not kept pace with the work
 
-Here are some ideas to get you started:
+I build around messy workflows, large datasets, and front-line feedback
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+- [Accurate Enroll](https://accurateenroll.com) — AI decision support and health benefits automation
+- [TrackMC](https://trackmc.ai) — Scoped team memory that survives employee turnover
+- [TerpTester](https://terptester.com) — Terpene database, PubMed articles, and COA analysis
+- [Paramount Protections](https://paramountprotections.com) — Custom home defense solutions in the GTA
+- [DevCannabis](https://devcannabis.com) — Normalized public datasets with a verifiable source registry
+- [Inkwaive](https://inkwaive.com) — E-signature and franchise deal acceleration pipeline
+- [LaxIQ.net](https://laxiq.net) — Program and player development platform designed for lacrosse
+
+## Stack
+
+Python · Django · FastAPI · PostgreSQL · LLMs
